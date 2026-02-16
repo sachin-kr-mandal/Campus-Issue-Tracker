@@ -1,0 +1,12 @@
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\controller\AuthenticationController.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\dto\AuthenticationResponse.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\security\SecurityConfiguration.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\dto\LoginRequest.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\model\User.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\security\JwtService.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\security\ApplicationConfig.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\BackendApplication.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\dto\RegisterRequest.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\service\AuthenticationService.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\repository\UserRepository.java
+C:\Users\sachi\Desktop\mini project\backend\src\main\java\com\example\backend\security\JwtAuthenticationFilter.java
